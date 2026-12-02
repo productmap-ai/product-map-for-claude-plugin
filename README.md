@@ -1,14 +1,14 @@
 # Product Map for Claude Code
 
-Product Map's product-management agents as slash commands in Claude Code. `/productmap:product-strategy-roadmap`,
-`/productmap:prd-specification`, `/productmap:user-research-planner` and the others answer with your project's knowledge base as
+Product Map's product-management agents as slash commands in Claude Code. `/pmap:product-strategy-roadmap`,
+`/pmap:prd-specification`, `/pmap:user-research-planner` and the others answer with your project's knowledge base as
 context, inside your normal coding session.
 
 ## Install
 
 ```
 /plugin marketplace add productmap-ai/product-map-for-claude-plugin
-/plugin install productmap@productmap
+/plugin install pmap@productmap
 /mcp
 ```
 

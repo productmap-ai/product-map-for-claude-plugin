@@ -1,8 +1,8 @@
 {
-  "name": "productmap",
+  "name": "pmap",
   "displayName": "Product Map",
-  "version": "1.2.0",
-  "description": "Product Map's product-management agents as slash commands in Claude Code: /productmap:product-strategy-roadmap, /productmap:prd-specification and friends answer with your project's knowledge base as context, inside your normal coding session, and propose knowledge changes you review like code.",
+  "version": "1.2.1",
+  "description": "Product Map's product-management agents as slash commands in Claude Code: /pmap:product-strategy-roadmap, /pmap:prd-specification and friends answer with your project's knowledge base as context, inside your normal coding session, and propose knowledge changes you review like code.",
   "author": {
     "name": "Product Map",
     "email": "hey@productmap.io",

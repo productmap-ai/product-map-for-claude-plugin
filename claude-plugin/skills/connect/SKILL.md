@@ -31,5 +31,5 @@ facts you have, and follow its `choose` flow.
 - If `storage_mode` is `git` and the project's `knowledge_root_path` folder (default `.productmap`) does not
   exist under `cwd`, say that the knowledge base is expected there and that agents work best once it is
   checked out.
-- Finish with one line: project name, type, storage_mode, and that `/productmap:<slug> <request>` runs an
-  agent here (`/productmap:agents` lists them).
+- Finish with one line: project name, type, storage_mode, and that `/pmap:<slug> <request>` runs an
+  agent here (`/pmap:agents` lists them).

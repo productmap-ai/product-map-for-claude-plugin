@@ -1,7 +1,7 @@
 # Product Map for Claude Code
 
-Product Map's product-management agents as slash commands in Claude Code. `/productmap:product-strategy-roadmap`,
-`/productmap:prd-specification`, `/productmap:ideal-customer-profile-icp` and the others answer with your project's knowledge base as
+Product Map's product-management agents as slash commands in Claude Code. `/pmap:product-strategy-roadmap`,
+`/pmap:prd-specification`, `/pmap:ideal-customer-profile-icp` and the others answer with your project's knowledge base as
 context, inside your normal coding session, and propose knowledge changes you review like code.
 
 Your session stays a coding session. Each command runs one agent for one request; Claude writes a short brief
@@ -12,7 +12,7 @@ turn in the same Product Map chat, which the website shows too.
 
 ```
 /plugin marketplace add productmap-ai/product-map-for-claude-plugin
-/plugin install productmap@productmap
+/plugin install pmap@productmap
 /mcp
 ```
 
@@ -26,14 +26,14 @@ at the repository root), or `claude --plugin-dir /path/to/product-map-for-claude
 
 | Command | What it does |
 |---|---|
-| `/productmap:<slug> <request>` | Runs that agent for one request - `/productmap:product-strategy-roadmap`, `/productmap:prd-specification`, `/productmap:user-research-planner`, ... The first call in a folder connects it to its project. |
-| `/productmap:agents` | Lists the agents for this folder's project with a starter request each. |
-| `/productmap:connect [project-id]` | Finds the project for this folder - from `.productmap/productmap.json`, the git remotes, or an earlier connection - or lets you pick or create one, and remembers it. |
-| `/productmap:context` | Reviews the open knowledge-change proposals for the project's context and applies or discards each. |
+| `/pmap:<slug> <request>` | Runs that agent for one request - `/pmap:product-strategy-roadmap`, `/pmap:prd-specification`, `/pmap:user-research-planner`, ... The first call in a folder connects it to its project. |
+| `/pmap:agents` | Lists the agents for this folder's project with a starter request each. |
+| `/pmap:connect [project-id]` | Finds the project for this folder - from `.productmap/productmap.json`, the git remotes, or an earlier connection - or lets you pick or create one, and remembers it. |
+| `/pmap:context` | Reviews the open knowledge-change proposals for the project's context and applies or discards each. |
 
 ### How a turn works
 
-1. You type `/productmap:product-strategy-roadmap should we drop the free tier?`
+1. You type `/pmap:product-strategy-roadmap should we drop the free tier?`
 2. Claude connects the folder to its project if it has not yet (once per folder; it asks you only when nothing
    matches, and never creates a project on its own), writes a brief about what you are working on, and runs
    the agent in this session's Product Map chat.
@@ -41,7 +41,7 @@ at the repository root), or `claude --plugin-dir /path/to/product-map-for-claude
 4. If the agent proposes a change to your product knowledge: for a project synced from this repository, Claude
    writes it into `.productmap/`, shows `git diff`, and asks you to accept (commit), edit, or discard. For a
    project whose context is stored on Product Map, accepting applies it there. Nothing is pushed unless you ask.
-5. You carry on coding. The next `/productmap:<slug>` command lands in the same chat.
+5. You carry on coding. The next `/pmap:<slug>` command lands in the same chat.
 
 ### Connecting a folder
 
