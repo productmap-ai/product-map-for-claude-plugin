@@ -7,7 +7,7 @@ allowed-tools: Read, Glob, Grep, LS
 
 # Product Map agent: Enable team collaboration
 
-Agent tool: `run_team_collaboration_leadership` (the `/pm:team-collaboration-leadership` command). The user's request: `$ARGUMENTS` (may be empty).
+Agent tool: `run_team_collaboration_leadership` (the `/productmap:team-collaboration-leadership` command). The user's request: `$ARGUMENTS` (may be empty).
 
 **Facts.** Gather them once per session and reuse them: `cwd` = `git rev-parse --show-toplevel` (the
 current folder when not in a git repository); `remotes` = the distinct URLs in `git remote -v`; `marker` = the
@@ -51,7 +51,7 @@ context in view.
    - `proposals_mode: "server"`: accept = `accept_context_proposals(project_id, [proposal_id])` (applied on
      Product Map); discard = `reject_context_proposals`.
 5. **Carry on** as the coding assistant. Only a Product Map command runs an agent; everything else you answer
-   yourself. Other agents are their own commands (`/pm:agents` lists them) and take their turns in the
+   yourself. Other agents are their own commands (`/productmap:agents` lists them) and take their turns in the
    same chat. Keep your own words around the agent's reply minimal.
 
 If the user has not said what they want yet, offer these starters and run the one they pick:

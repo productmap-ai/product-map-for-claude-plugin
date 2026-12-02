@@ -1,5 +1,5 @@
 ---
-description: List the Product Map agents available for this folder's project, with what each one is for and a starter request, so the user can pick a /pm:<slug> command.
+description: List the Product Map agents available for this folder's project, with what each one is for and a starter request, so the user can pick a /productmap:<slug> command.
 argument-hint: ""
 allowed-tools: Read, Glob, Grep, LS
 ---
@@ -16,7 +16,8 @@ facts you have, and follow its `choose` flow.
 - Find the project id: `marker` above; otherwise call `connect_workspace` with the facts above (and follow
   its `choose` flow if it asks).
 - Call `list_agents(project_id=<project_id>)`.
-- Show a table: the row's `command` (`/pm:<slug>`), name, summary, and the first starter's title.
-- End with one line: `/pm:<slug> <request>` runs one of them in this session; the agents take
+- Show a table: the command `/productmap:<slug>` built from the row's `slug`, name, summary, and the first
+  starter's title.
+- End with one line: `/productmap:<slug> <request>` runs one of them in this session; the agents take
   turns in the same Product Map chat.
 - Do not run an agent here.

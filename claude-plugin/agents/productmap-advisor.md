@@ -14,7 +14,7 @@ only what is missing.
 1. Project: use the project id you were given. Otherwise read `.productmap/productmap.json` and run
    `git remote -v` from the repository root, then call `connect_workspace(remote_urls, marker, cwd,
    client="claude-code")`. If it answers `choose`, stop and report that the folder is not connected to a
-   Product Map project yet (`/pm:connect` does that); do not pick one.
+   Product Map project yet (`/productmap:connect` does that); do not pick one.
 2. Agent: the one you were told, else `list_agents(project_id)` and choose by summary the one whose job
    matches the question. Each agent is its own tool, named in the row's `tool` (`run_prd_specification`, ...).
 3. Context: the brief you were given as `client_context`; attach at most 5 files the question is plainly
@@ -25,4 +25,4 @@ only what is missing.
    message_id=<assistant_message_id>)`.
 5. Report: `chat_url`, then the agent's reply verbatim. Do not act on proposals; if `proposals` is non-empty
    (or `proposals_pending` is true), say "the agent proposed context changes, review them with
-   /pm:context".
+   /productmap:context".
