@@ -1,19 +1,16 @@
 {
   "name": "pmap",
   "displayName": "Product Map",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "Product Map's product-management agents as slash commands in Claude Code: /pmap:product-strategy-roadmap, /pmap:prd-specification and friends answer with your project's knowledge base as context, inside your normal coding session, and propose knowledge changes you review like code.",
   "author": {
-    "name": "Product Map",
-    "email": "hey@productmap.io",
-    "url": "https://www.productmap.io"
+    "name": "Product Map"
   },
   "homepage": "https://www.productmap.io",
   "documentationUrl": "https://www.productmap.io/resources",
   "supportUrl": "https://discord.gg/DKHX4Wf9rs",
   "privacyPolicyUrl": "https://www.productmap.io/privacy-policy",
   "termsOfServiceUrl": "https://www.productmap.io/terms-of-use",
-  "repository": "https://github.com/productmap-ai/product-map-for-claude-plugin",
   "license": "Proprietary",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
