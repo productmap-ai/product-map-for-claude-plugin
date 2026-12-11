@@ -73,7 +73,7 @@ plugin holds no keys and reads nothing from your environment.
 
 - your request, as you typed it;
 - a brief Claude writes about the work in progress (under 1,500 characters), which may quote short diff excerpts;
-- the repository's git remote URLs and the path of the repository root, to find the project for this folder;
+- the repository's git remotes and the path of the repository root, to find the project for this folder;
 - files you named for the request, at most 10, after Claude lists their paths and you confirm. Claude never
   attaches a file that holds keys or passwords, and the background advisor sends no file contents.
 

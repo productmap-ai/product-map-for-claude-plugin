@@ -1,6 +1,8 @@
 {
-  "productmap": {
-    "type": "http",
-    "url": "https://app.productmap.io/platform-api/mcp"
+  "mcpServers": {
+    "productmap": {
+      "type": "http",
+      "url": "https://app.productmap.io/platform-api/mcp"
+    }
   }
 }

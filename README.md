@@ -19,7 +19,7 @@ at the repository root), or `claude --plugin-dir /path/to/product-map-for-claude
 
 Full documentation: [claude-plugin/README.md](claude-plugin/README.md). What the plugin sends to Product Map, what it
 changes on your machine and which permissions it asks for: [Data and permissions](claude-plugin/README.md#data-and-permissions). Website: https://www.productmap.io.
-Support: hey@productmap.io. Privacy policy: https://www.productmap.io/privacy-policy. Terms:
+Support: hey@productmap.io or https://discord.gg/DKHX4Wf9rs. Documentation: https://www.productmap.io/resources. Privacy policy: https://www.productmap.io/privacy-policy. Terms:
 https://www.productmap.io/terms-of-use. The connector the plugin declares is the Product Map MCP server at
 https://app.productmap.io/platform-api/mcp.
 
