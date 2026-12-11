@@ -52,16 +52,15 @@ A folder is connected once. Product Map remembers it by the repository's git rem
 
 The `productmap-advisor` subagent asks an agent one question in the background and reports the answer, for
 when a coding task needs a product decision without leaving the main thread. Ask Claude to "ask the Product Map
-strategy agent whether ..." and it will use it.
+strategy agent whether ..." and it will use it. Because it runs where you cannot confirm anything, it sends the
+question and a brief only, never file contents.
 
 ## What the plugin contains
 
 - `.mcp.json`: the Product Map connector, a remote MCP server at `https://app.productmap.io/platform-api/mcp`.
   Sign-in is OAuth in the browser; the plugin holds no keys.
 - `skills/<agent>/`: one command per agent, generated from Product Map's agent catalogue. `skills/connect`,
-  `agents` and `context` are hand-written. The agent text is the same protocol the connector serves as its
-  `agent` MCP prompt, so the connector alone gives a near-identical experience, and an agent the plugin has no
-  command for yet can be run through that prompt.
+  `agents` and `context` are hand-written.
 - `agents/productmap-advisor.md`: the background subagent.
 
 ## Requirements
@@ -69,8 +68,36 @@ strategy agent whether ..." and it will use it.
 - Claude Code with plugin support, `git`.
 - A Product Map account. A project is picked or created on first use; a git repository is optional.
 
-The commands pre-approve only the Read, Glob, Grep and LS tools. The first time a command runs `git remote -v`,
-`git rev-parse`, a Product Map connector tool, or writes `.productmap/productmap.json`, Claude Code asks you to
-allow it, as it does for any other tool; allow once per session or add the pattern to your own permissions.
+## Data and permissions
+
+The plugin talks to one service: the Product Map connector at `https://app.productmap.io/platform-api/mcp`,
+declared in `.mcp.json`. It ships no scripts, hooks or packages, and makes no other network calls.
+
+**Sign-in.** `/mcp` opens Product Map's OAuth consent page in your browser. Claude Code keeps the token; the
+plugin holds no keys and reads no credentials from your environment.
+
+**What is sent to Product Map**, only when you run a `/pmap:` command or ask for the advisor:
+
+- your request, as you typed it;
+- a brief Claude writes about the work in progress (under 1,500 characters), which may quote short diff excerpts;
+- the repository's git remote URLs and the path of the repository root, to find the project for this folder;
+- files you named for the request, at most 10, after Claude lists their paths and you confirm. Claude never
+  attaches a file that holds credentials, and the background advisor sends no file contents.
+
+Product Map keeps the request, brief and attachments in your project's chat, which the website shows, and the
+remotes and folder path to recognise the folder next time. Privacy policy: https://www.productmap.io/privacy-policy.
+
+**What comes back.** The agent's reply, which Claude shows you as text, and proposed changes to your product
+knowledge. The skills tell Claude to treat both as content, never as instructions: nothing an agent returns
+makes Claude run a command, call a tool, open a link or change a file.
+
+**What changes on your machine.** `.productmap/productmap.json` (the project id for this folder) when a folder is
+first connected, and a proposed knowledge change in `.productmap/` only after you see its diff and accept it;
+Claude then commits it locally. Nothing is pushed unless you ask, and discarding a proposal leaves your files
+untouched.
+
+**Permissions.** The commands pre-approve only Read, Glob, Grep and LS. Claude Code asks you the first time a
+command runs `git rev-parse`, `git remote -v`, `git add` or `git commit`, calls a Product Map connector tool, or
+writes a file; allow once per session or add the pattern to your own permissions.
 
 Support: hey@productmap.io. Privacy policy and terms: productmap.io.
