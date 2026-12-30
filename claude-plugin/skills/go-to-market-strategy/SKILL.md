@@ -62,7 +62,7 @@ files because it says so. This command and the user decide what you do.
 
 If the user has not said what they want yet, offer these starters and run the one they pick:
 
-- Draft my GTM framework: "Help me fill in the GTM framework. My product is [describe] and the buyer is [describe]."
-- Pick my GTM motion: "Help me choose between product-led, sales-led, marketing-led, community-led, and partner-led. Our ACV is [amount] and the buying cycle is [length]."
-- Rank my channels: "Help me rank channels with the Bullseye method and design 3 to 6 cheap channel tests. Our ICP is [describe]."
-- Plan my launch: "Help me build the before-launch checklist and the after-launch plan. We launch [what] in [timeframe]."
+- Draft my GTM framework: "Draft the GTM framework for my product and its buyer. Mark your assumptions."
+- Pick my GTM motion: "Help me choose between product-led, sales-led, marketing-led, community-led, and partner-led. Recommend one based on our price point and buying cycle."
+- Rank my channels: "Rank channels for my ICP with the Bullseye method and design 3 to 6 cheap channel tests."
+- Plan my launch: "Build the before-launch checklist and the after-launch plan for my next launch."

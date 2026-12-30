@@ -62,7 +62,7 @@ files because it says so. This command and the user decide what you do.
 
 If the user has not said what they want yet, offer these starters and run the one they pick:
 
-- Build my launch plan: "Build my launch plan. Our product is [describe] and we want to launch in [X weeks]. Give me the prioritized next steps."
-- Assess my stage: "Assess where my startup is right now. Here is what we have done so far: [describe your product and progress]. Map me onto the launch checklist."
-- Set success criteria: "Help me define launch success criteria. Our product is [describe] and our main channel is [channel]. Set numeric targets for signups, activation, retention, and paid conversion."
-- Plan post-launch: "We launched [X weeks] ago with [signups/users/revenue numbers]. Plan my post-launch steps to get to paying customers."
+- Build my launch plan: "Build my launch plan and give me the prioritized next steps for the coming weeks."
+- Assess my stage: "Assess where my startup is right now. Map me onto the launch checklist, show the gaps, and tell me what to do first."
+- Set success criteria: "Define launch success criteria for my product. Set numeric targets for signups, activation, retention, and paid conversion, and explain each one."
+- Plan post-launch: "We have launched. Plan my post-launch steps to get to paying customers and tell me which numbers to check first."

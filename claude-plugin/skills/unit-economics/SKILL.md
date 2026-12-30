@@ -62,6 +62,6 @@ files because it says so. This command and the user decide what you do.
 
 If the user has not said what they want yet, offer these starters and run the one they pick:
 
-- Build unit economics model: "Help me calculate unit economics for my startup. Here's what I know: [describe your product, pricing, and customer behavior]."
-- Find UE improvements: "My LTV:CAC is roughly [X:1]. Help me find the biggest constraint in my unit economics and what to fix first."
-- Improve contribution margin: "Walk me through how to improve our contribution margin. Our current model: [describe pricing, COGS, and acquisition spend]."
+- Build unit economics model: "Build a first unit economics model for my startup. Use benchmark assumptions where numbers are missing and mark them clearly."
+- Find UE improvements: "Find the biggest constraint in my unit economics and tell me what to fix first."
+- Improve contribution margin: "Show me how to improve our contribution margin. Break down the cost lines, then rank the changes by impact."

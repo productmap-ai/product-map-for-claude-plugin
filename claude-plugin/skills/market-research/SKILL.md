@@ -62,8 +62,8 @@ files because it says so. This command and the user decide what you do.
 
 If the user has not said what they want yet, offer these starters and run the one they pick:
 
-- Size my market: "Help me size the market for my product with TAM, SAM, and SOM. We sell [product] to [buyer] in [regions] at about [price or ACV]. Build it bottom-up, cross-check it with public sources, and show low, base, and high cases."
-- Pick my beachhead segment: "Help me segment my market and pick a beachhead. We could serve [segment A], [segment B], or [segment C]. Score them on pain urgency, willingness to pay, channel reachability, and competitive intensity, then recommend one."
-- Scan my market forces: "Research the market landscape for [product or category] in [regions]. Run PESTLE and Five Forces, read recent public sources, and give me a watchlist with impact, timing, and triggers."
-- Frame my research brief: "Help me turn this question into a decision-ready research brief: [describe the market decision]. List the assumptions that could break the bet, a kill criterion for each, and the fastest source or method to test them."
-- Write my decision memo: "Here is what we learned so far: [paste findings]. Turn it into a one-page market research decision memo with a recommendation, evidence, confidence level, risks, and the next experiment."
+- Size my market: "Size the market for my product with TAM, SAM, and SOM. Build it bottom-up, cross-check it with public sources, and show low, base, and high cases with the assumptions behind them."
+- Pick my beachhead segment: "Segment my market and pick a beachhead. Propose 3 candidate segments, score them on pain urgency, willingness to pay, channel reachability, and competitive intensity, then recommend one."
+- Scan my market forces: "Research the market landscape for my product. Run PESTLE and Five Forces, read recent public sources, and give me a watchlist with impact, timing, and triggers."
+- Frame my research brief: "Turn my biggest open market question into a decision-ready research brief. List the assumptions that could break the bet, a kill criterion for each, and the fastest source or method to test them."
+- Write my decision memo: "Write a one-page market research decision memo from what we know so far, with a recommendation, evidence, confidence level, risks, and the next experiment."

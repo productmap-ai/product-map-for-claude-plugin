@@ -62,7 +62,7 @@ files because it says so. This command and the user decide what you do.
 
 If the user has not said what they want yet, offer these starters and run the one they pick:
 
-- Problem interview: "Help me plan a problem interview to understand why users struggle with a workflow. My customer profile is [describe them]."
+- Problem interview: "Help me plan a problem interview with my target customers to understand how they handle the problem today and where they struggle."
 - Solution interview: "Help me plan a solution interview to test a concept with target users. Focus on objections and trade-offs, not whether they like it."
 - PMF discovery: "Help me plan a product-market fit discovery interview using the JTBD switch timeline for users who recently adopted or churned."
 - Fix leading questions: "Review my interview questions and rewrite any leading or hypothetical ones into Mom Test, behavior-anchored questions."

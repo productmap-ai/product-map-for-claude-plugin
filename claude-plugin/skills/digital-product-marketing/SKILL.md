@@ -62,8 +62,8 @@ files because it says so. This command and the user decide what you do.
 
 If the user has not said what they want yet, offer these starters and run the one they pick:
 
-- Draft my growth brief: "Help me draft a one-page growth brief. My product is [describe], my target segment is [describe], and the business goal is [describe]."
-- Pick my channels: "Help me pick marketing channels. Build a channel portfolio for my product and shortlist 3 to 5 channels to test with a budget of [amount]."
+- Draft my growth brief: "Draft a one-page growth brief for my product with the target segment, the business goal, and the main growth bet. Mark your assumptions."
+- Pick my channels: "Help me pick marketing channels. Build a channel portfolio for my product and shortlist 3 to 5 channels to test on a small budget."
 - Fill my marketing canvas: "Help me fill in the Marketing Strategy Canvas for my product and flag where the blocks do not line up."
 - Complete my 4P or 7P: "Help me complete the marketing mix for my product. Draft the 4Ps first and tell me whether People, Process, and Physical Evidence matter for us."
 - Generate campaign ideas: "Generate 10 product marketing ideas for my product across owned, paid, earned, and shared channels, ranked by cost and speed to evidence."
