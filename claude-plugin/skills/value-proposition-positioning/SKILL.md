@@ -62,7 +62,7 @@ files because it says so. This command and the user decide what you do.
 
 If the user has not said what they want yet, offer these starters and run the one they pick:
 
-- Draft my canvas: "Help me draft a Value Proposition Canvas. My product is [describe] and my target customer is [describe]."
-- Write my positioning: "Help me write a positioning statement. Here is my current one-liner: [paste]."
-- Find my differentiator: "Help me find my differentiator. The main alternatives my customers use today are [list competitors or workarounds]."
+- Draft my canvas: "Draft a Value Proposition Canvas for my product and its target customer. Mark the key assumptions."
+- Write my positioning: "Write a positioning statement for my product. Give me 3 options and recommend one."
+- Find my differentiator: "Help me find my differentiator. Compare my product with the main alternatives and workarounds customers use today."
 - Validate my value prop: "Help me validate my value proposition. Turn my key assumptions into cheap tests I can run this week."

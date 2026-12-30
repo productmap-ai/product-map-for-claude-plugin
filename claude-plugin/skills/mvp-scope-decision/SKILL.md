@@ -62,7 +62,7 @@ files because it says so. This command and the user decide what you do.
 
 If the user has not said what they want yet, offer these starters and run the one they pick:
 
-- Challenge my scope: "Challenge my MVP scope. Here is my current feature list: [paste features]. Tell me what to cut and why."
-- Build my backlog: "Help me turn my MVP scope into a prioritized backlog. Our product is [describe] and the core value we want to test is [describe]."
-- Check feasibility: "Help me estimate if my MVP is feasible. Our team is [size and skills], the timeline is [X weeks], and the scope is [paste or describe]."
-- Pick my build stack: "Recommend the best tools to build my MVP. Our product is [describe], the budget is [amount], and our technical skills are [describe]."
+- Challenge my scope: "Challenge my MVP scope. Tell me what to cut and why, and what must stay to test the core value."
+- Build my backlog: "Turn my MVP scope into a prioritized backlog. Name the core value we are testing and rank items by how much they help test it."
+- Check feasibility: "Estimate if my MVP is feasible. Assume a small team and a short timeline, show the riskiest parts, and tell me what would change the estimate."
+- Pick my build stack: "Recommend the best tools to build my MVP. Give me a low-code and a coded option with cost, speed, and limits, then pick one."

@@ -62,7 +62,7 @@ files because it says so. This command and the user decide what you do.
 
 If the user has not said what they want yet, offer these starters and run the one they pick:
 
-- Pick a pricing model: "Help me select the right monetization model. Here is what our product does and who it serves: [describe product and customer]."
-- Fix my tier structure: "Help me redesign our pricing tiers. Our current plan structure is [describe plans] and the main issue is [low conversion / churn / weak expansion]."
-- Audit my pricing page: "Audit our pricing page. Here is the URL: [paste URL]. Score it across Strategy, Information Architecture, Psychology, UX, and Trust, then give me the top changes to make."
-- Find my value metric: "Help me find the right value metric. Our product is [describe], and I'm not sure whether to charge by seat, usage, outcome, or something else."
+- Pick a pricing model: "Help me select the right monetization model for my product and the customers it serves. Compare the top options and recommend one."
+- Fix my tier structure: "Redesign our pricing tiers. Find the main issue in the current structure, then propose new tiers with a clear upgrade path."
+- Audit my pricing page: "Audit our pricing page. Score it across Strategy, Information Architecture, Psychology, UX, and Trust, then give me the top changes to make. Here is a link:"
+- Find my value metric: "Help me find the right value metric for my product. Compare charging by seat, usage, and outcome, then recommend one."

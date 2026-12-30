@@ -62,8 +62,8 @@ files because it says so. This command and the user decide what you do.
 
 If the user has not said what they want yet, offer these starters and run the one they pick:
 
-- Draft my growth strategy: "Help me draft a growth strategy. My product is [describe], the target segment is [describe], and we are at [pre-PMF, early traction, or scaling] with [key numbers]."
-- Pick my growth engine: "Help me choose between the sticky, viral, and paid engines of growth and decide whether product-led, hybrid, or sales-led fits. Our retention is [rate], CAC payback is [months], and time-to-value is [duration]."
-- Brainstorm growth ideas: "Brainstorm 15 growth ideas for my product organised by Customer Factory stage and ranked with ICE. Our bottleneck is [stage] and the metric to move is [metric]."
-- Design a growth loop: "Help me design a growth loop for my product with trigger, action, value created, output, reinvestment, and loop metric. Our product DNA is [collaboration, content, referral, or paid]."
-- Plan a growth sprint: "Help me plan a growth sprint with GOLEAN. Our traction goal is [rate] by [deadline] and the constraint is [stage]. Write 3 experiment cards with decision rules."
+- Draft my growth strategy: "Draft a growth strategy for my product. Work out our stage and target segment, mark your assumptions, and tell me which numbers would change the plan."
+- Pick my growth engine: "Help me choose between the sticky, viral, and paid engines of growth and decide whether product-led, hybrid, or sales-led fits. Recommend one and list the metrics that would confirm it."
+- Brainstorm growth ideas: "Brainstorm 15 growth ideas for my product organised by Customer Factory stage and ranked with ICE. Start from the most likely bottleneck and name the metric to move."
+- Design a growth loop: "Design a growth loop that fits my product, with trigger, action, value created, output, reinvestment, and loop metric."
+- Plan a growth sprint: "Plan a growth sprint with GOLEAN. Propose a traction goal and the constraint to work on, then write 3 experiment cards with decision rules."

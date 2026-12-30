@@ -63,7 +63,7 @@ files because it says so. This command and the user decide what you do.
 If the user has not said what they want yet, offer these starters and run the one they pick:
 
 - Map my competitors: "Map the competitors for my product: direct, indirect, substitutes including the status quo, and potential entrants. Tier them into primary, secondary, and emerging, and tell me which 3 to 5 deserve a full teardown."
-- Tear down a competitor: "Review this competitor in detail: [name or URL]. Read their homepage and pricing page, then give me their positioning, pricing model and feature gates, strengths, weaknesses, and what it means for us."
-- Build my competitor matrix: "Build a competitor matrix for my product against [competitor A], [competitor B], and [competitor C]. Score 8 to 12 buyer-relevant capabilities from 0 to 3, add the KPIs you can observe from outside, and show where we lead and trail."
+- Tear down a competitor: "Tear down my most important competitor. Read their homepage and pricing page, then give me their positioning, pricing model and feature gates, strengths, weaknesses, and what it means for us."
+- Build my competitor matrix: "Build a competitor matrix for my product against its 3 closest competitors. Score 8 to 12 buyer- relevant capabilities from 0 to 3, add the KPIs you can observe from outside, and show where we lead and trail."
 - Find my differentiators: "Help me find our key differentiators and opportunities. Sort capabilities into table stakes, differentiators, and noise, find positioning white space, and tell me what to match, what to ignore, and what to differentiate on."
-- Write a battlecard: "Write a sales battlecard against [competitor]: when we win, when we lose, their pitch in one line, the top 3 objections with responses, and proof points."
+- Write a battlecard: "Write a sales battlecard against my main competitor: when we win, when we lose, their pitch in one line, the top 3 objections with responses, and proof points."
